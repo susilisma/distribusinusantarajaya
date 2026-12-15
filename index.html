@@ -5,128 +5,288 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>PT Distribusi Nusantara Jaya — Pengembangan Aplikasi E-Commerce</title>
 <meta name="description" content="PT Distribusi Nusantara Jaya, Jakarta. Pengembangan aplikasi perdagangan melalui internet (e-commerce).">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2c46'/%3E%3Ctext x='32' y='41' font-family='Arial' font-size='23' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EDNJ%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#0f2c46">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='41' font-family='Georgia,serif' font-size='24' font-weight='700' fill='%23c9a468' text-anchor='middle'%3EDNJ%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b1220">
+<meta name="color-scheme" content="light dark">
 <link rel="canonical" href="https://distribusinusantarajaya.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://distribusinusantarajaya.com/">
 <meta property="og:title" content="PT Distribusi Nusantara Jaya">
 <meta property="og:description" content="Pengembangan aplikasi perdagangan melalui internet (e-commerce). Jakarta, Indonesia.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PT Distribusi Nusantara Jaya","url":"https://distribusinusantarajaya.com/","email":"info@distribusinusantarajaya.com","address":{"@type":"PostalAddress","streetAddress":"Pluit Karang Utara Lantai 2, Blok A2 Utara No. 175B, Pluit, Penjaringan","addressLocality":"Jakarta Utara","addressRegion":"DKI Jakarta","addressCountry":"ID"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PT Distribusi Nusantara Jaya","url":"https://distribusinusantarajaya.com/","email":"info@distribusinusantarajaya.com","description":"Pengembangan aplikasi perdagangan melalui internet (e-commerce).","address":{"@type":"PostalAddress","streetAddress":"Pluit Karang Utara Lantai 2, Blok A2 Utara No. 175B, Pluit, Penjaringan","addressLocality":"Jakarta Utara","addressRegion":"DKI Jakarta","addressCountry":"ID"}}</script>
 <style>
-:root{--navy:#0f2c46;--teal:#0e7c78;--ink:#1b2733;--soft:#5b6a78;--bg:#ffffff;--alt:#f3f6f8;--line:#dfe6ec}
+:root{
+  --ink:#0b1220;--ink2:#121b2e;--brass:#c9a468;--brass-d:#8a6a33;
+  --paper:#f6f4ef;--paper2:#ece8df;--text:#151a23;--mute:#5d6470;--line:#d9d4c8;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Noto Serif SC","Songti SC","SimSun",serif;
+  --sans:"Segoe UI",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#0e1522;--paper2:#131c2c;--text:#e9e6de;--mute:#9aa3b2;--line:#25304a;--brass-d:#c9a468}
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Segoe UI",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
-.w{max-width:1040px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
-header .w{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:66px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);text-decoration:none}
-.mark{background:var(--navy);color:#fff;border-radius:9px;font-size:13px;letter-spacing:1px;padding:7px 9px}
-nav{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
-nav a{color:var(--soft);text-decoration:none;font-size:14.5px}
-nav a:hover{color:var(--teal)}
-.lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
-.lang button{font:inherit;font-size:13px;border:0;background:none;color:var(--soft);padding:4px 12px;cursor:pointer}
-.lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
-.hero{background:linear-gradient(135deg,var(--navy),#12485a 60%,var(--teal));color:#fff;padding:86px 0 92px}
-.kicker{font-size:13px;letter-spacing:3px;text-transform:uppercase;opacity:.75}
-h1{font-size:clamp(30px,5.2vw,50px);line-height:1.18;margin:14px 0 18px;max-width:17em}
-.hero p{max-width:36em;opacity:.9;font-size:17.5px}
-.btn{display:inline-block;margin-top:30px;background:#fff;color:var(--navy);text-decoration:none;font-weight:700;border-radius:99px;padding:12px 26px}
-section{padding:68px 0}
-section.alt{background:var(--alt)}
-h2{font-size:28px;color:var(--navy);margin-bottom:14px}
-.lead{max-width:46em;color:var(--soft);font-size:16.5px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:30px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
-.card b{display:block;color:var(--teal);font-size:13px;letter-spacing:2px;margin-bottom:8px}
-.card h3{font-size:18px;color:var(--navy);margin-bottom:8px}
-.card p{font-size:15px;color:var(--soft)}
-dl{margin-top:26px;border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:220px 1fr;gap:14px;border-bottom:1px solid var(--line);padding:15px 2px}
-dt{color:var(--soft);font-size:14.5px}
-dd{font-weight:600;overflow-wrap:anywhere}
-.contact a{color:var(--teal);font-weight:700;overflow-wrap:anywhere}
-footer{background:var(--navy);color:#b9c8d6;font-size:13.5px;padding:28px 0}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:8px 14px;border-radius:8px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-section{scroll-margin-top:66px}
-@media(max-width:620px){header{position:static}nav{width:100%;justify-content:space-between;gap:10px}.brand{font-size:15px}.row{grid-template-columns:1fr;gap:2px}.hero{padding:56px 0 62px}section{padding:48px 0}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--text);background:var(--paper);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--brass);color:#111;padding:8px 14px;border-radius:6px;z-index:20}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px;border-radius:3px}
+
+/* header */
+header{position:fixed;inset:0 0 auto 0;z-index:10;background:rgba(11,18,32,.66);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,164,104,.16)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.brand{display:flex;align-items:baseline;gap:12px;text-decoration:none;color:#f1ede3}
+.brand b{font-family:var(--serif);font-weight:600;font-size:22px;letter-spacing:.14em;color:var(--brass)}
+.brand span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#aab2c2}
+nav{display:flex;align-items:center;gap:30px}
+nav a.l{font-size:13px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:#c3c9d6;transition:color .2s}
+nav a.l:hover{color:var(--brass)}
+.lang{display:flex;gap:2px;border:1px solid rgba(201,164,104,.35);border-radius:99px;padding:2px}
+.lang button{font:inherit;font-size:12px;letter-spacing:.08em;border:0;background:none;color:#aab2c2;padding:4px 11px;border-radius:99px;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--brass);color:#111}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 700px at 80% 20%,#1a2744 0%,var(--ink) 60%);color:#f1ede3;min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:132px 0 96px}
+.hero svg.art{position:absolute;right:-24%;top:50%;width:min(900px,95vw);transform:translateY(-50%);opacity:.9;pointer-events:none}
+.hero .w{position:relative}
+.kicker{font-size:12.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);display:flex;align-items:center;gap:14px}
+.kicker::before{content:"";width:44px;height:1px;background:var(--brass)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,7vw,86px);line-height:1.06;letter-spacing:-.015em;margin:28px 0 28px;max-width:14em}
+h1 em{font-style:normal;color:var(--brass)}
+.hero p.sub{max-width:34em;font-size:clamp(17px,1.6vw,20px);color:#b9c0cf}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:44px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:15px 26px;border:1px solid var(--brass);color:var(--brass);transition:background .25s,color .25s}
+.btn.solid{background:var(--brass);color:#10151f}
+.btn:hover{background:var(--brass);color:#10151f}
+.btn.solid:hover{background:transparent;color:var(--brass)}
+.scroll{position:absolute;left:28px;bottom:30px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#7f8899;writing-mode:vertical-rl;display:none}
+@media (min-width:1000px){.scroll{display:block}}
+
+/* sections */
+section{padding:clamp(72px,11vw,150px) 0}
+section.alt{background:var(--paper2)}
+.sec{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
+@media (min-width:900px){.sec{grid-template-columns:260px minmax(0,1fr);gap:72px}}
+.label{font-size:12.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass-d);padding-top:10px;border-top:1px solid var(--brass-d);align-self:start}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(28px,4vw,50px);line-height:1.2;letter-spacing:-.01em;margin-bottom:28px;max-width:20em}
+.lead{color:var(--mute);max-width:40em;font-size:18px}
+
+/* services */
+.rows{margin-top:56px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px 24px;padding:34px 0;border-bottom:1px solid var(--line)}
+.row .n{font-family:var(--serif);font-size:28px;color:var(--brass-d);line-height:1.2}
+.row h3{font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.4vw,28px);line-height:1.3;margin-bottom:8px}
+.row p{color:var(--mute);max-width:36em;grid-column:2}
+@media (min-width:900px){.row{grid-template-columns:90px minmax(0,1.1fr) minmax(0,1fr);align-items:baseline}.row h3{margin:0}.row p{grid-column:auto}}
+
+/* principles */
+.pr{display:grid;gap:36px;margin-top:56px}
+@media (min-width:800px){.pr{grid-template-columns:repeat(3,1fr);gap:48px}}
+.pr div{border-top:1px solid var(--line);padding-top:22px}
+.pr h3{font-family:var(--serif);font-weight:400;font-size:24px;margin-bottom:8px}
+.pr p{color:var(--mute);font-size:16px}
+
+/* facts */
+dl{border-top:1px solid var(--line)}
+.f{display:grid;gap:4px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+@media (min-width:760px){.f{grid-template-columns:240px minmax(0,1fr)}}
+dt{font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+dd{font-size:18px}
+
+/* contact */
+.contact{background:var(--ink);color:#f1ede3}
+.contact .label{color:var(--brass);border-color:var(--brass)}
+.contact h2{margin-bottom:20px}
+.contact .lead{color:#aab2c2}
+.mail{display:inline-block;margin-top:36px;font-family:var(--serif);font-size:clamp(22px,4.4vw,48px);text-decoration:none;color:var(--brass);border-bottom:1px solid rgba(201,164,104,.45);padding-bottom:6px;word-break:break-all;transition:border-color .2s}
+.mail:hover{border-color:var(--brass)}
+
+footer{background:#070c16;color:#7f8899;font-size:13px;letter-spacing:.06em;padding:30px 0}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* motion (content stays visible without JS) */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn,nav a.l,.mail{transition:none}}
+
+@media (max-width:760px){
+  body{font-size:16px}
+  .w{padding:0 20px}
+  nav a.l{display:none}
+  .brand span{display:none}
+  .hero{padding:110px 0 72px}
+  .row{grid-template-columns:48px minmax(0,1fr)}
+}
+@media print{header{position:static}.hero{min-height:0;padding:40px 0}.js .rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#tentang">Langsung ke isi</a>
-<header><div class="w">
-<a class="brand" href="#top"><span class="mark">DNJ</span>PT Distribusi Nusantara Jaya</a>
-<nav>
-<a href="#tentang" data-i="n1">Tentang</a>
-<a href="#layanan" data-i="n2">Layanan</a>
-<a href="#legal" data-i="n3">Legalitas</a>
-<a href="#kontak" data-i="n4">Kontak</a>
-<span class="lang" role="group" aria-label="Language"><button type="button" data-l="id" aria-pressed="true">ID</button><button type="button" data-l="en" aria-pressed="false">EN</button><button type="button" data-l="zh" aria-pressed="false">中文</button></span>
+<a class="skip" href="#main" data-i="skip">Lewati ke konten</a>
+
+<header>
+<div class="w">
+<a class="brand" href="#top" aria-label="PT Distribusi Nusantara Jaya"><b>DNJ</b><span>Distribusi Nusantara Jaya</span></a>
+<nav aria-label="Navigasi utama">
+<a class="l" href="#tentang" data-i="n1">Tentang</a>
+<a class="l" href="#layanan" data-i="n2">Layanan</a>
+<a class="l" href="#perusahaan" data-i="n3">Perusahaan</a>
+<a class="l" href="#kontak" data-i="n4">Kontak</a>
+<div class="lang" role="group" aria-label="Bahasa / Language">
+<button type="button" data-l="id" aria-pressed="true">ID</button>
+<button type="button" data-l="en" aria-pressed="false">EN</button>
+<button type="button" data-l="zh" aria-pressed="false">中文</button>
+</div>
 </nav>
-</div></header>
+</div>
+</header>
 
-<main id="top">
-<div class="hero"><div class="w">
+<main id="main">
+<div class="hero" id="top">
+<svg class="art" viewBox="0 0 800 800" fill="none" stroke="#c9a468" aria-hidden="true" focusable="false">
+<g stroke-width="1">
+<circle cx="400" cy="400" r="120" opacity=".5"/>
+<circle cx="400" cy="400" r="200" opacity=".36"/>
+<circle cx="400" cy="400" r="280" opacity=".26"/>
+<circle cx="400" cy="400" r="360" opacity=".16"/>
+<path d="M40 400H760M400 40V760" opacity=".14"/>
+<path d="M145 145L655 655M655 145L145 655" opacity=".08"/>
+</g>
+<circle cx="400" cy="400" r="5" fill="#c9a468" stroke="none"/>
+<circle cx="520" cy="400" r="3" fill="#c9a468" stroke="none" opacity=".8"/>
+<circle cx="400" cy="200" r="3" fill="#c9a468" stroke="none" opacity=".8"/>
+<circle cx="258" cy="542" r="3" fill="#c9a468" stroke="none" opacity=".8"/>
+<circle cx="680" cy="400" r="3" fill="#c9a468" stroke="none" opacity=".6"/>
+</svg>
+<div class="w">
 <div class="kicker">Jakarta · Indonesia</div>
-<h1 data-i="h1">Pengembangan aplikasi perdagangan melalui internet</h1>
-<p data-i="hp">PT Distribusi Nusantara Jaya mengembangkan aplikasi e-commerce untuk membantu pelaku usaha menjalankan perdagangan secara daring.</p>
-<a class="btn" href="#kontak" data-i="cta">Hubungi Kami</a>
-</div></div>
+<h1 data-i="h1">Aplikasi perdagangan daring, dirancang dengan teliti.</h1>
+<p class="sub" data-i="hp">PT Distribusi Nusantara Jaya mengembangkan aplikasi e-commerce yang membantu pelaku usaha berdagang secara daring.</p>
+<div class="btns">
+<a class="btn solid" href="#kontak" data-i="cta">Hubungi kami</a>
+<a class="btn" href="#layanan" data-i="cta2">Lihat layanan</a>
+</div>
+</div>
+<div class="scroll" aria-hidden="true">Scroll</div>
+</div>
 
-<section id="tentang"><div class="w">
-<h2 data-i="a">Tentang Kami</h2>
+<section id="tentang"><div class="w sec">
+<div class="label rv" data-i="a">Tentang kami</div>
+<div class="rv">
+<h2 data-i="ah">Kami membangun perangkat lunak untuk perdagangan di internet.</h2>
 <p class="lead" data-i="ap">Kami adalah perseroan terbatas yang berkedudukan di Penjaringan, Jakarta Utara. Bidang usaha kami adalah aktivitas pengembangan aplikasi perdagangan melalui internet (e-commerce).</p>
-</div></section>
-
-<section id="layanan" class="alt"><div class="w">
-<h2 data-i="s">Layanan</h2>
-<p class="lead" data-i="sp">Layanan kami berfokus pada aplikasi untuk perdagangan elektronik.</p>
-<div class="cards">
-<article class="card"><b>01</b><h3 data-i="c1">Pengembangan Aplikasi E-Commerce</h3><p data-i="c1p">Perancangan dan pembuatan aplikasi toko daring sesuai kebutuhan usaha.</p></article>
-<article class="card"><b>02</b><h3 data-i="c2">Fitur Katalog dan Transaksi</h3><p data-i="c2p">Pengembangan katalog produk, alur pemesanan, dan pengelolaan transaksi.</p></article>
-<article class="card"><b>03</b><h3 data-i="c3">Pemeliharaan dan Pengembangan</h3><p data-i="c3p">Perbaikan, pembaruan, dan penambahan fitur setelah aplikasi berjalan.</p></article>
 </div>
 </div></section>
 
-<section id="legal"><div class="w">
-<h2 data-i="l">Informasi Perusahaan</h2>
-<dl>
-<div class="row"><dt data-i="l1">Nama Perusahaan</dt><dd>PT Distribusi Nusantara Jaya</dd></div>
-<div class="row"><dt data-i="l2">Nomor Induk Berusaha (NIB)</dt><dd>0266000932196</dd></div>
-<div class="row"><dt data-i="l3">Bidang Usaha</dt><dd data-i="l3v">Aktivitas Pengembangan Aplikasi Perdagangan Melalui Internet (E-Commerce)</dd></div>
-<div class="row"><dt data-i="l4">Alamat Kantor</dt><dd>Pluit Karang Utara Lantai 2, Blok A2 Utara No. 175B, Kel. Pluit, Kec. Penjaringan, Jakarta Utara, DKI Jakarta</dd></div>
-</dl>
+<section id="layanan" class="alt"><div class="w sec">
+<div class="label rv" data-i="s">Layanan</div>
+<div>
+<div class="rv">
+<h2 data-i="sh">Dari rancangan sampai aplikasi yang berjalan.</h2>
+<p class="lead" data-i="sp">Layanan kami berfokus pada aplikasi untuk perdagangan elektronik.</p>
+</div>
+<div class="rows">
+<div class="row rv"><span class="n">01</span><h3 data-i="c1">Pengembangan Aplikasi E-Commerce</h3><p data-i="c1p">Perancangan dan pembuatan aplikasi toko daring sesuai kebutuhan usaha.</p></div>
+<div class="row rv"><span class="n">02</span><h3 data-i="c2">Fitur Katalog dan Transaksi</h3><p data-i="c2p">Pengembangan katalog produk, alur pemesanan, dan pengelolaan transaksi.</p></div>
+<div class="row rv"><span class="n">03</span><h3 data-i="c3">Pemeliharaan dan Pengembangan</h3><p data-i="c3p">Perbaikan, pembaruan, dan penambahan fitur setelah aplikasi berjalan.</p></div>
+</div>
+</div>
 </div></section>
 
-<section id="kontak" class="alt contact"><div class="w">
-<h2 data-i="k">Kontak</h2>
+<section id="cara"><div class="w sec">
+<div class="label rv" data-i="p">Cara kerja</div>
+<div>
+<div class="rv"><h2 data-i="ph">Tiga prinsip yang kami pegang.</h2></div>
+<div class="pr">
+<div class="rv"><h3 data-i="p1">Sederhana</h3><p data-i="p1p">Antarmuka dan alur transaksi yang mudah dipahami pengguna.</p></div>
+<div class="rv"><h3 data-i="p2">Jelas</h3><p data-i="p2p">Ruang lingkup, jadwal, dan hasil kerja dibahas terbuka sejak awal.</p></div>
+<div class="rv"><h3 data-i="p3">Berkelanjutan</h3><p data-i="p3p">Aplikasi dirawat dan dikembangkan setelah diluncurkan.</p></div>
+</div>
+</div>
+</div></section>
+
+<section id="perusahaan" class="alt"><div class="w sec">
+<div class="label rv" data-i="l">Informasi perusahaan</div>
+<div class="rv">
+<dl>
+<div class="f"><dt data-i="l1">Nama Perusahaan</dt><dd>PT Distribusi Nusantara Jaya</dd></div>
+<div class="f"><dt data-i="l2">Nomor Induk Berusaha (NIB)</dt><dd>0266000932196</dd></div>
+<div class="f"><dt data-i="l3">Bidang Usaha</dt><dd data-i="l3v">Aktivitas Pengembangan Aplikasi Perdagangan Melalui Internet (E-Commerce)</dd></div>
+<div class="f"><dt data-i="l4">Alamat Kantor</dt><dd>Pluit Karang Utara Lantai 2, Blok A2 Utara No. 175B, Kel. Pluit, Kec. Penjaringan, Jakarta Utara, DKI Jakarta</dd></div>
+</dl>
+</div>
+</div></section>
+
+<section id="kontak" class="contact"><div class="w sec">
+<div class="label rv" data-i="k">Kontak</div>
+<div class="rv">
+<h2 data-i="kh">Mari berbincang.</h2>
 <p class="lead" data-i="kp">Untuk pertanyaan dan kerja sama, silakan kirim email kepada kami.</p>
-<p style="margin-top:18px;font-size:19px"><a href="mailto:info@distribusinusantarajaya.com">info@distribusinusantarajaya.com</a></p>
+<a class="mail" href="mailto:info@distribusinusantarajaya.com">info@distribusinusantarajaya.com</a>
+</div>
 </div></section>
 </main>
 
-<footer><div class="w">© 2026 PT Distribusi Nusantara Jaya · Jakarta</div></footer>
+<footer><div class="w"><span>© 2026 PT Distribusi Nusantara Jaya</span><span>Jakarta · Indonesia</span></div></footer>
 
 <script>
 (function(){
+document.documentElement.classList.add("js");
 var T={
-en:{n1:"About",n2:"Services",n3:"Company",n4:"Contact",h1:"Internet commerce application development",hp:"PT Distribusi Nusantara Jaya develops e-commerce applications that help businesses trade online.",cta:"Contact Us",a:"About Us",ap:"We are an Indonesian limited liability company based in Penjaringan, North Jakarta. Our line of business is the development of applications for trade over the internet (e-commerce).",s:"Services",sp:"Our services focus on applications for electronic commerce.",c1:"E-Commerce Application Development",c1p:"Design and development of online store applications around your business needs.",c2:"Catalogue and Transaction Features",c2p:"Product catalogues, ordering flows and transaction management.",c3:"Maintenance and Enhancement",c3p:"Fixes, updates and new features after your application is live.",l:"Company Information",l1:"Company Name",l2:"Business Identification Number (NIB)",l3:"Business Activity",l3v:"Development of Applications for Trade over the Internet (E-Commerce)",l4:"Office Address",k:"Contact",kp:"For enquiries and partnerships, please send us an email."},
-zh:{n1:"公司简介",n2:"服务",n3:"公司信息",n4:"联系我们",h1:"互联网贸易（电子商务）应用开发",hp:"PT Distribusi Nusantara Jaya 开发电子商务应用，帮助企业开展线上贸易。",cta:"联系我们",a:"公司简介",ap:"本公司是一家印尼有限责任公司，位于雅加达北区 Penjaringan。经营范围为互联网贸易（电子商务）应用开发。",s:"服务",sp:"我们的服务围绕电子商务应用展开。",c1:"电商应用开发",c1p:"按企业需求设计和开发网店应用。",c2:"商品目录与交易功能",c2p:"开发商品目录、下单流程和交易管理功能。",c3:"维护与迭代",c3p:"应用上线后的修复、更新和新功能开发。",l:"公司信息",l1:"公司名称",l2:"企业登记号（NIB）",l3:"经营范围",l3v:"互联网贸易（电子商务）应用开发活动",l4:"办公地址",k:"联系我们",kp:"咨询与合作，请发邮件给我们。"}};
+en:{skip:"Skip to content",n1:"About",n2:"Services",n3:"Company",n4:"Contact",
+h1:"Online commerce applications, crafted with care.",
+hp:"PT Distribusi Nusantara Jaya develops e-commerce applications that help businesses trade online.",
+cta:"Contact us",cta2:"View services",
+a:"About us",ah:"We build software for trade on the internet.",
+ap:"We are an Indonesian limited liability company based in Penjaringan, North Jakarta. Our line of business is the development of applications for trade over the internet (e-commerce).",
+s:"Services",sh:"From design to a working application.",sp:"Our services focus on applications for electronic commerce.",
+c1:"E-Commerce Application Development",c1p:"Design and development of online store applications around your business needs.",
+c2:"Catalogue and Transaction Features",c2p:"Product catalogues, ordering flows and transaction management.",
+c3:"Maintenance and Enhancement",c3p:"Fixes, updates and new features after your application is live.",
+p:"How we work",ph:"Three principles we keep to.",
+p1:"Simple",p1p:"Interfaces and checkout flows that people understand at a glance.",
+p2:"Clear",p2p:"Scope, schedule and deliverables are discussed openly from the start.",
+p3:"Lasting",p3p:"Applications are maintained and improved after launch.",
+l:"Company information",l1:"Company Name",l2:"Business Identification Number (NIB)",l3:"Business Activity",
+l3v:"Development of Applications for Trade over the Internet (E-Commerce)",l4:"Office Address",
+k:"Contact",kh:"Let's talk.",kp:"For enquiries and partnerships, please send us an email."},
+zh:{skip:"跳到正文",n1:"关于",n2:"服务",n3:"公司",n4:"联系",
+h1:"线上贸易应用，精心打造。",
+hp:"PT Distribusi Nusantara Jaya 开发电子商务应用，帮助企业开展线上贸易。",
+cta:"联系我们",cta2:"查看服务",
+a:"关于我们",ah:"我们为互联网贸易开发软件。",
+ap:"本公司是一家印尼有限责任公司，位于雅加达北区 Penjaringan。经营范围为互联网贸易（电子商务）应用开发。",
+s:"服务",sh:"从设计到上线运行的应用。",sp:"我们的服务围绕电子商务应用展开。",
+c1:"电商应用开发",c1p:"按企业需求设计和开发网店应用。",
+c2:"商品目录与交易功能",c2p:"开发商品目录、下单流程和交易管理功能。",
+c3:"维护与迭代",c3p:"应用上线后的修复、更新和新功能开发。",
+p:"工作方式",ph:"我们坚持三条原则。",
+p1:"简洁",p1p:"界面和交易流程，让用户一眼就懂。",
+p2:"清楚",p2p:"范围、进度和交付成果，从一开始就公开讨论。",
+p3:"长久",p3p:"应用上线后继续维护和改进。",
+l:"公司信息",l1:"公司名称",l2:"企业登记号（NIB）",l3:"经营范围",
+l3v:"互联网贸易（电子商务）应用开发活动",l4:"办公地址",
+k:"联系",kh:"欢迎来谈。",kp:"咨询与合作，请发邮件给我们。"}};
 var els=[].slice.call(document.querySelectorAll("[data-i]"));
 T.id={};els.forEach(function(e){T.id[e.dataset.i]=e.textContent});
 var btns=[].slice.call(document.querySelectorAll("[data-l]"));
-function set(l){if(!T[l])l="id";els.forEach(function(e){e.textContent=T[l][e.dataset.i]});
-btns.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
-document.documentElement.lang=l==="zh"?"zh-CN":l;
-try{localStorage.setItem("dnj-lang",l)}catch(e){}}
-btns.forEach(function(b){b.addEventListener("click",function(){set(b.dataset.l)})});
+function set(l,save){
+  if(!T[l])l="id";
+  els.forEach(function(e){var v=T[l][e.dataset.i];if(v!==undefined)e.textContent=v});
+  btns.forEach(function(b){b.setAttribute("aria-pressed",b.dataset.l===l)});
+  document.documentElement.lang=l==="zh"?"zh-CN":l;
+  if(save){try{localStorage.setItem("dnj-lang",l)}catch(e){}}
+}
+btns.forEach(function(b){b.addEventListener("click",function(){set(b.dataset.l,true)})});
 var start=(location.hash.match(/lang=(\w+)/)||[])[1];
-try{start=start||localStorage.getItem("dnj-lang")}catch(e){}
-if(start)set(start);
+if(!start){try{start=localStorage.getItem("dnj-lang")}catch(e){}}
+if(!start){var nl=(navigator.language||"").slice(0,2);start=nl==="zh"?"zh":nl==="en"?"en":"id"}
+if(start!=="id")set(start,false);
+var rv=[].slice.call(document.querySelectorAll(".rv"));
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}})},{threshold:.12,rootMargin:"0px 0px -6% 0px"});
+  rv.forEach(function(e){io.observe(e)});
+}else{rv.forEach(function(e){e.classList.add("in")})}
 })();
 </script>
 </body>
